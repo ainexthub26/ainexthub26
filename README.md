@@ -10,9 +10,16 @@ Freelancer: software, AI integration, and audio/video editing for YouTube.
 - **Benchmarking:** baselines, isolated experiments, independent verification of AI agents' results
 - **AI video & YouTube:** audio and video editing and production for YouTube, with AI-generated
   footage from Google Veo 3.1 and Gemini Omni Flash (Google Cloud) and local ComfyUI workflows
-  (Wan 2.2, LTX-Video, MiniMax H3) tuned for low VRAM.
+  (Wan 2.2, LTX-Video, MiniMax H3) tuned for low VRAM, with an OpenCode automation that picks
+  one of the three local video models for each job.
   See them on [Skriveno Znanje X](https://www.youtube.com/@SkrivenoZnanje_X)
 - **AI-assisted software:** from requirements to tested, self-contained packages for Windows and Linux
+
+### ⚙️ How I work
+- **Local-first:** as much as possible runs on my own PC, independent of internet access and subscriptions
+- **Never stuck on limits:** when Claude Pro or ChatGPT Plus limits run out, work continues on strong free
+  NVIDIA NIM models, wired into Claude Code, Kilo Code, GitHub Copilot, OpenCode, Antigravity and DeepSeek Harness
+- **Isolated setups:** every integration in its own environment, so a new tool never breaks a working one
 
 ### 📊 Highlights
 - **79.97%** BFCL-v4 function-calling benchmark of a local 9B model (2,899 / 3,625)
