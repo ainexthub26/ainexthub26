@@ -1,0 +1,29 @@
+# Hi, I'm Vladimir Curcin 👋
+
+**Mechanical engineer working in applied AI.** I connect AI models, agents and tools into
+systems that work, test them with measurable results, and make them run on consumer hardware.
+Freelancer: software, AI integration, and audio/video editing for YouTube.
+
+### 🔧 What I work on
+- **Local AI:** running LLMs and generative models on an 8 GB GPU: quantization, offloading, inference tuning
+- **AI agents & integrations:** Claude Code, Codex, Copilot, Antigravity, Goose; custom proxies for NVIDIA NIM models; MCP
+- **Benchmarking:** baselines, isolated experiments, independent verification of AI agents' results
+- **AI video & YouTube:** audio and video editing and production for YouTube, with AI-generated
+  footage from Google Veo 3.1 and Gemini Omni Flash (Google Cloud) and local ComfyUI workflows
+  (Wan 2.2, LTX-Video, MiniMax H3) tuned for low VRAM.
+  See them on [Skriveno Znanje X](https://www.youtube.com/@SkrivenoZnanje_X)
+- **AI-assisted software:** from requirements to tested, self-contained packages for Windows and Linux
+
+### 📊 Highlights
+- **79.97%** BFCL-v4 function-calling benchmark of a local 9B model (2,899 / 3,625)
+- **31/31** tests: NVIDIA NIM models integrated into Google Antigravity
+- **67/67** tests: GTD task manager (todo.txt) delivered to a client, bundled Python for Windows & Linux
+- **[FreeVPN - OVPN Loader](https://github.com/ainexthub26/FreeVPN-OVPN-Loader):** my fork of FreeVPN with secure .ovpn import and encrypted profiles
+
+### 🔭 Interests
+AI agents and multi-agent systems · local AI infrastructure · generative media ·
+robotics · autonomous driving · quantum computing · space tech · AI in engineering
+
+### 📫 Contact
+Open to collaboration with small, innovative teams.
+**Email:** vladimir.curcin(at)gmail.com · **YouTube:** [@SkrivenoZnanje_X](https://www.youtube.com/@SkrivenoZnanje_X)
