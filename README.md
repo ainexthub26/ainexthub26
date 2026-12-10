@@ -25,7 +25,7 @@ Freelancer: software, AI integration, and audio/video editing for YouTube.
 - **79.97%** BFCL-v4 function-calling benchmark of a local 9B model (2,899 / 3,625)
 - **31/31** tests: NVIDIA NIM models integrated into Google Antigravity
 - **67/67** tests: GTD task manager (todo.txt) delivered to a client, bundled Python for Windows & Linux
-- **[FreeVPN - OVPN Loader](https://github.com/ainexthub26/FreeVPN-OVPN-Loader):** my fork of FreeVPN with secure .ovpn import and encrypted profiles
+- **[FreeVPN - OVPN Loader](https://github.com/ainexthub26/FreeVPN-OVPN-Loader):** my Windows VPN client, a mod of FreeVPN: secure .ovpn import, encrypted profiles, bundled OpenVPN, installer, auto-reconnect, released with GitHub Actions
 
 ### 🔭 Interests
 AI agents and multi-agent systems · local AI infrastructure · generative media ·
