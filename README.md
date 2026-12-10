@@ -1,4 +1,4 @@
-# Hi, I'm Vladimir Curcin 👋
+# Hi, I'm Vladimir Curcin 🎯
 
 **Mechanical engineer working in applied AI.** I connect AI models, agents and tools into
 systems that work, test them with measurable results, and make them run on consumer hardware.
