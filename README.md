@@ -26,6 +26,7 @@ Freelancer: software, AI integration, and YouTube video production with cloud an
 - **31/31** tests: NVIDIA NIM models integrated into Google Antigravity
 - **67/67** tests: GTD task manager (todo.txt) delivered to a client, bundled Python for Windows & Linux
 - **[FreeVPN - OVPN Loader](https://github.com/ainexthub26/FreeVPN-OVPN-Loader):** my Windows VPN client, a mod of FreeVPN: secure .ovpn import, encrypted profiles, bundled OpenVPN, installer, auto-reconnect, released with GitHub Actions
+- **[AI-Chat-History-Miner](https://github.com/ainexthub26/AI-Chat-History-Miner):** search your entire ChatGPT history offline: local SQLite/FTS5 search, secret detection, AI-agent skill, 110/110 tests, AGPL-3.0
 
 ### 🔭 Interests
 AI agents and multi-agent systems · local AI infrastructure · generative media ·
