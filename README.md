@@ -2,17 +2,17 @@
 
 **Mechanical engineer working in applied AI.** I connect AI models, agents and tools into
 systems that work, test them with measurable results, and make them run on consumer hardware.
-Freelancer: software, AI integration, and audio/video editing for YouTube.
+Freelancer: software, AI integration, and YouTube video production with cloud and local AI video generators.
 
 ### 🔧 What I work on
 - **Local AI:** running LLMs and generative models on an 8 GB GPU: quantization, offloading, inference tuning
 - **AI agents & integrations:** Claude Code, Codex, Copilot, Antigravity, Goose; custom proxies for NVIDIA NIM models; MCP
 - **Benchmarking:** baselines, isolated experiments, independent verification of AI agents' results
-- **AI video & YouTube:** audio and video editing and production for YouTube, with AI-generated
-  footage from Google Veo 3.1 and Gemini Omni Flash (Google Cloud) and local ComfyUI workflows
-  (Wan 2.2, LTX-Video, MiniMax H3) tuned for low VRAM, with an OpenCode automation that picks
-  one of the three local video models for each job.
-  See them on [Skriveno Znanje X](https://www.youtube.com/@SkrivenoZnanje_X)
+- **AI video & YouTube:** I produce and edit YouTube videos with AI footage from two sources:
+  - **Cloud:** Google Veo 3.1 and Gemini Omni Flash (Google Cloud)
+  - **Local, on my own PC (8 GB GPU):** 3 generators in ComfyUI (Wan 2.2, LTX-Video, MiniMax H3), tuned for low VRAM;
+    an OpenCode automation picks the right one for each job
+  - See them on [Skriveno Znanje X](https://www.youtube.com/@SkrivenoZnanje_X)
 - **AI-assisted software:** from requirements to tested, self-contained packages for Windows and Linux
 
 ### ⚙️ How I work
